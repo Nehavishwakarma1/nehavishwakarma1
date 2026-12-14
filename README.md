@@ -62,7 +62,7 @@ Welcome to my GitHub profile! I'm a BSc IT graduate passionate about transformin
 - Created an interactive Excel dashboard.
 - Analyzed sales performance and business metrics.
 
-### 🌐 Hotel Website
+### 🌐 Restaurent Website
 - Developed a responsive website using HTML, CSS and JavaScript.
 
 ---
