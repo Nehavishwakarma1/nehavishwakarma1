@@ -19,7 +19,7 @@ Welcome to my GitHub profile! I'm a BSc IT graduate passionate about transformin
 
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/Nehavishwakarma1)
 
-[![Portfolio]([https://img.shields.io/badge/Portfolio-Visit-purple?style=for-the-badge&logo=googlechrome](https://nehavishwakarma1.github.io/My-Portfolio-DA/))](https://nehavishwakarma1.github.io/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-purple?style=for-the-badge&logo=googlechrome)](https://nehavishwakarma1.github.io/My-Portfolio-DA/)
 
 ---
 
